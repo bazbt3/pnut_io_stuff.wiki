@@ -9,4 +9,4 @@ At the time of writing the network is in open-beta and requires an invitation be
 * [pnut.io](https://pnut.io) - the main page.
 * [A list of apps](https://pnut.io/apps) - mobile, desktop and web.
 * [http://www.updip.link](http://www.updip.link) - a developer incentive programme: support your service's creator!
-* [[Post count achievements|ADN_PCA.md]] - badges awarded upon reaching a predetermined number of posts. *Taken from a version of the App.net Wiki on 2017-03-12.*
+* [[Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts. *Taken from a version of the App.net Wiki on 2017-03-12.*
