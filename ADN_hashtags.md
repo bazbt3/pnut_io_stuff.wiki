@@ -5,27 +5,25 @@ Being a very sociable social network, App.net generated a number of groups spann
 ## Weekly events:
 
 ### Mondays
-\#MondayNightDanceParty (\#MNDP) (@jdscolam) - request your favourite music.
+* \#MondayNightDanceParty (\#MNDP) (@jdscolam) - request your favourite music.
 
 ### Tuesdays
-\#TuesdayChallenge (@isaacjw) - create themed art.
+* \#TuesdayChallenge (@isaacjw) - create themed art.
 
 ### Wednesdays
-\#WednesdayChallenge (\#WedC) (@nitinkhanna) - write a themed 1-post story; 256 or fewer characters.
+* \#WednesdayChallenge (\#WedC) (@nitinkhanna) - write a themed 1-post story; 256 or fewer characters.
 
 ### Fridays
-\#GameFriday (@sham) - get your game face on!
-
-### Fridays too!
-\#WorkChat (@pamdavis, now @pamela) - get or give tips that help you work smarter.
+* \#GameFriday (@sham) - get your game face on!
+* \#WorkChat (@pamdavis, now @pamela) - get or give tips that help you work smarter.
 
 ### Sundays
-\#QuoteSunday (@zephyr) - post a quote that sums up what you're thinking.
+* \#QuoteSunday (@zephyr) - post a quote that sums up what you're thinking.
 
 ## Monthly events:
 
 ### Every 15th day of the month
-\#BookClub (by ??) - read and discuss a book together.
+* \#BookClub (by ??) - read and discuss a book together.
 
 ### Every second Monday of the month
-\#ThemeMonday (starts on Sunday around noon UTC) (@berklee) - change your avatar to a theme for a day or more.
+* \#ThemeMonday (starts on Sunday around noon UTC) (@berklee) - change your avatar to a theme for a day or more.
