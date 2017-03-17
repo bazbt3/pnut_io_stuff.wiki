@@ -9,4 +9,14 @@ At the time of writing the network is in open-beta and requires an invitation be
 * [pnut.io](https://pnut.io) - the main page.
 * [A list of apps](https://pnut.io/apps) - mobile, desktop and web.
 * [http://www.updip.link](http://www.updip.link) - a developer incentive programme: support your service's creator!
-* [[Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts. *Taken from a version of the App.net Wiki on 2017-03-12.*
+
+## History:
+
+It's inevitable that comparisons to App.net will be made. The strengths, however small, should be built on.  For example:
+
+* [[ADN Hashtags|ADN_hashtags]] - Hashtags associated with regular events, with states of mind…
+* [[ADN Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
+
+---
+
+Some data taken from a 2014 version of the [App.net Wiki saved at the Internet Archive.](http://web.archive.org/web/20140621133823/http://appdotnetwiki.net/w/index.php?title=Main_Page)
