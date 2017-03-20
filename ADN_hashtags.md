@@ -26,4 +26,4 @@ Being a very sociable social network, App.net generated a number of groups spann
 * \#BookClub (by ??) - read and discuss a book together.
 
 ### Every second Monday of the month
-* \#ThemeMonday (starts on Sunday around noon UTC) (@berklee) - change your avatar to a theme for a day or more.
+* \#ThemeMonday (starts on Sunday around noon UTC) (Concept by @alicia, ably implemented by @@berklee) - change your avatar to a theme for a day or more.
