@@ -1,8 +1,8 @@
 ## What is pnut.io?
 
-[**https://pnut.io**](https://pnut.io) is a social network created by @33MHz, one which borrows heavily from the nuts-and-bolts design of the now-defunct App.net social network.
+[**https://pnut.io**](https://pnut.io) is a social network created by @33MHz, one which borrows heavily from the nuts-and-bolts design of the now-defunct [App.net](https://en.wikipedia.org/wiki/App.net) social network.
 
-At the time of writing the network is in open-beta and requires an invitation before signing up.
+At the time of writing this network is in open beta and requires an invitation before signing up.
 
 ## Links:
 
@@ -17,6 +17,12 @@ It's inevitable that comparisons to App.net will be made.  However, App.net ceas
 
 * [[ADN Hashtags|ADN_hashtags]] - Hashtags associated with regular events, with states of mind…
 * [[ADN Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
+
+## FAQ:
+
+* **Who is behind (or in front of) pnut.io?**  @33MHz (aka Robert.)
+* **Why does my text sometimes look a bit odd?**  Pnut.io uses [a version of Markdown](https://daringfireball.net/projects/markdown/) - a text formatting standard.  Dependent on the app or service you post with it's best to separate paragraphs with a blank line, and use e.g. *`*italic*`* or **`**bold**`** for emphasis.  Even this might prove unpredictable.
+* **Why can I not post an image?**  During these early days there is currently no file storage 'native' to pnut.io.  This means you must either make a link to an external file or setup an external image hosting service account to post within an app.  However Markdown image links (`![Image text](image URL)`) don't usually work yet.
 
 ---
 
