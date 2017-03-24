@@ -20,9 +20,20 @@ It's inevitable that comparisons to App.net will be made.  However, App.net ceas
 
 ## FAQ:
 
+
+### Who?
 * **Who is behind (or in front of) pnut.io?**  @33MHz (aka Robert.)
+* **Who are all the others?** Ask, read bios, get involved.
+
+### What?
+* **How like Usenet is pnut.io, are there rigid etiquette rules?** Not very, and not really. If you see a conversation just jump in; simply put, don't shout at others.
+* **Is it ok if I…** Almost certainly, if you're civilised about it.
+
+### Why?
 * **Why does my text sometimes look a bit odd?**  Pnut.io uses [a version of Markdown](https://daringfireball.net/projects/markdown/) - a text formatting standard.  Dependent on the app or service you post with it's best to separate paragraphs with a blank line, and use e.g. *`*italic*`* or **`**bold**`** for emphasis.  Even this might prove unpredictable.
 * **Why can I not post an image?**  During these early days there is currently no file storage 'native' to pnut.io.  This means you must either make a link to an external file or setup an external image hosting service account to post within an app.  However Markdown image links (`![Image text](image URL)`) don't usually work yet.
+
+### Er…
 * **Never mind that techy stuff; I've chatted, participated in challenges, bought apps, so where is my t-shirt‽** Ask @blumenkraft, though you probably missed the unofficial first, *utterly exclusive* designs!
 
 ---
