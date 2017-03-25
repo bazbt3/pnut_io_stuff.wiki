@@ -2,7 +2,7 @@
 
 | Note |
 | :--- |
-| This document is not simply intended to provide a record of what once existed at App.net, a social network closed during early 2017. For that see [an static App.net Wiki PCA listing.](https://github.com/bazbt3/appdotnet_stuff/wiki/ADN_PCA) **This** document is intended to be be updated, shaped by popular demand. |
+| This document is not simply intended to provide a record of what once existed at App.net, a social network closed during early 2017. For that see [a static App.net Wiki PCA listing.](https://github.com/bazbt3/appdotnet_stuff/wiki/ADN_PCA) **This** document is intended to be be updated, shaped by popular demand. |
 
 Being a very sociable social network, App.net generated a number of groups spanning many interests.  Here are just a few of the regular things.
 
