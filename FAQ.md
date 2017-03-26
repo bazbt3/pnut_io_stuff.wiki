@@ -14,7 +14,7 @@
 
 ### When?
 * **When did pnut.io start up?** Mid-September 2016 (exact date to follow.)
-* ** When and what was the first post?**  10 September 21:14pm, by @33MHz:
+* ** When and what was the first post?**  10 September 2016 21:14pm, by @33MHz:
 
 > So, West Virginia--my birth state--they changed the slogan on the interstate signs to "Open for business" for a while. -Ross.   
 #quoteSunday    
