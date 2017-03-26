@@ -6,7 +6,7 @@ At the time of writing this network is in open beta and requires an invitation b
 
 ## History:
 
-It's inevitable that comparisons to App.net will be made.  However, App.net ceased operating at 2017-03-17T06:45Z. The strengths of that network, however small individually, are bing built on.  For example a willingness to engage with others of different beliefs, points of view, and the more trivial such as:
+It's inevitable that comparisons to App.net will be made.  However, App.net ceased operating at 2017-03-17T06:45Z. The strengths of that network, however small individually, are being built on; for example a willingness to engage with others of different beliefs, points of view; and the more trivial such as:
 
 * [[ADN Hashtags|ADN_hashtags]] - Hashtags associated with regular events, with states of mind…
 * [[ADN Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
