@@ -20,7 +20,7 @@
 #quoteSunday    
 **URL:** [https://posts.pnut.io/1](https://posts.pnut.io/1)
 
-* **How many users are there?** From its humble beginnings and despite a lack of the usual unsustainable frenzy around new networks, 400 was passed on 2017-03-19 and should have hit 500 by the end of that month.
+* **How many users are there?** From its humble beginnings and despite a lack of the usual unsustainable frenzy around new networks, 400 was passed on 2017-03-19 and should hit 500 during April.
 
 ### Apps:
 * **Where are the apps?** You scrolled past the list on the way down here.
