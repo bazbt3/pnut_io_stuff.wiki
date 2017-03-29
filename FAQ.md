@@ -9,8 +9,7 @@
 * **Is it ok if I…** Almost certainly, if you're civilised about it.
 
 ### Why?
-* [Potentially misleading:] **Why does my text sometimes look a bit odd?**  Pnut.io uses [a version of Markdown](https://daringfireball.net/projects/markdown/) - a text formatting standard.  Dependent on the app or service you post with it's best to separate paragraphs with a blank line, and use e.g. *`*italic*`* or **`**bold**`** for emphasis.  Even this might prove utterly unpredictable.
-* **Why can I not post an image?**  During these early days there is currently no file storage 'native' to pnut.io.  This means you must either make a link to an external file or setup an external image hosting service account to post within an app.  However Markdown image links (`![Image text](image URL)`) don't usually work yet.
+* **Why can I not post an image?**  During these early days there is currently no file storage 'native' to pnut.io.  This means you must either make a link to an external file or setup an external image hosting service account to post within an app.  However Markdown image links (`![Image text](image URL)`) don't usually work correctly yet.
 
 ### When?
 * **When did pnut.io start up?** Mid-September 2016 (exact date to follow.)
