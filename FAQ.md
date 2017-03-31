@@ -12,12 +12,12 @@
 * **Why can I not post an image?**  During these early days there is currently no file storage 'native' to pnut.io.  This means you must either make a link to an external file or setup an external image hosting service account to post within an app.  However Markdown image links (`![Image text](image URL)`) don't usually work correctly yet.
 
 ### When?
-* **When did pnut.io start up?** Mid-September 2016 (exact date to follow.)
-* **When and what was the first post?**  10 September 2016 21:14pm, by @33MHz:
+* **When did pnut.io start up?** Mid-September 2016.
+* **When and what was the first post?** 10 September 2016 21:14pm, [https://posts.pnut.io/1](https://posts.pnut.io/1) by @33MHz:
 
-> So, West Virginia--my birth state--they changed the slogan on the interstate signs to "Open for business" for a while. -Ross.   
-#quoteSunday    
-**URL:** [https://posts.pnut.io/1](https://posts.pnut.io/1)
+  > So, West Virginia--my birth state--they changed the slogan on the interstate signs to "Open for business" for a while.    
+-Ross.   
+#quoteSunday
 
 * **How many users are there?** From its humble beginnings and despite a lack of the usual unsustainable frenzy around new networks, 400 was passed on 2017-03-19 and should hit 500 during April.
 
