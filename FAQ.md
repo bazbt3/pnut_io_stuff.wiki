@@ -21,6 +21,9 @@
 
 * **How many users are there?** From its humble beginnings and despite a lack of the usual unsustainable frenzy around new networks, 400 was passed on 2017-03-19 and should hit 500 during April.
 
+### How?
+* **How do I find hashtags, RSS feeds for them?** *(From the pnut updates page)* Basic view of tags at `https://pnut.io/tags/{tag}` and RSS for them at `https://pnut.io/feed/rss/posts/tags/{tag}`
+
 ### Apps:
 * **Where are the apps?** You scrolled past the list on the way down here.
 * **No, really, where are the apps?!** Please look at the [official list](https://pnut.io/apps) and the [User-Powered Developer Incentive Programme.](http://www.updip.link/)
