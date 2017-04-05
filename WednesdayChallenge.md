@@ -12,7 +12,7 @@ For more detail [see the App.net Wiki page.](https://github.com/bazbt3/appdotnet
 
 ### Deutsch:
 * *From [@schmidt_fu's pnut.io post:](https://posts.pnut.io/64400)*    
-> "Guten Abend, nach altem Brauch ([\#WednesdayChallenge](https://pnut.io/tags/WednesdayChallenge)) rufe ich auf, eine kurze Geschichte zu schreiben. Sie passe in 256 Zeichen, trage das Zeichen [\#WedC](https://pnut.io/tags/WedC) oder [\#MitC](https://pnut.io/tags/MitC) und treffe das Thema dieser Woche "Links" (deutsch oder englisch).
+> "Guten Abend, nach altem Brauch ([\#WednesdayChallenge](https://pnut.io/tags/WednesdayChallenge)) rufe ich auf, eine kurze Geschichte zu schreiben. Sie passe in 256 Zeichen, trage das Zeichen [\#WedC](https://pnut.io/tags/WedC) oder [\#MitC](https://pnut.io/tags/MitC) und treffe das Thema dieser Woche "Links" (deutsch oder englisch)    
 [\#MittwochsChallenge](https://pnut.io/tags/MittwochsChallenge)"
 
 ### More:
