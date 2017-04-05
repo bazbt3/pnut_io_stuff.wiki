@@ -7,7 +7,7 @@ At the time of writing this network is in open beta and requires an invitation b
 It's inevitable that comparisons to App.net will be made due to both the evolution of the basic infrastructure and the migration of users from the previous network.  However, App.net ceased operating at 2017-03-17T06:45Z.  The strengths of that network, however small individually, are being built on at pnut.io; for example a willingness to engage with others of different beliefs, points of view; and the more trivial such as:
 
 * [[pnut.io Hashtags|ADN_hashtags]] - Hashtags associated with regular events, with states of mind…
-  * [[The \#WednesdayChallenge|WednesdayChallenge]] - a weekly 1-post themed short story challenge.
+  * [[The #WednesdayChallenge|WednesdayChallenge]] - a weekly 1-post themed short story challenge.
 * [[pnut.io Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
 
 ## Links:
