@@ -9,13 +9,13 @@ Being a very sociable social network, pnut.io's predecessor App.net generated a 
 ## Weekly events:
 
 ### Mondays
-* \#MondayNightDanceParty ([\#MNDP](https://pnut.io/tags/MNDP)) (@jdscolam) - request your favourite music.
+* \#MondayNightDanceParty, abbreviated to [\#MNDP](https://pnut.io/tags/MNDP) (live hashtag) (@jdscolam) - request your favourite music.
 
 ### Tuesdays
 * *\#TuesdayChallenge (@isaacjw) - create themed art.*
 
 ### Wednesdays
-* \#WednesdayChallenge ([\#WedC](https://pnut.io/tags/WedC)) (created by @nitinkhanna, maintained by @bazbt3) - write a themed 1-post story; 256 or fewer characters.  A complementary German-language hashtag has been proposed, the \#MittwochsChallenge [\#MitC](https://pnut.io/tags/MitC), though its use isn't widespread just yet.
+* [[#WednesdayChallenge|WednesdayChallenge]] (page) abbreviated to [\#WedC](https://pnut.io/tags/WedC) (live hashtag) (created by @nitinkhanna, maintained by @bazbt3) - write a themed 1-post story; 256 or fewer characters.  A complementary German-language hashtag has been proposed, the \#MittwochsChallenge [\#MitC](https://pnut.io/tags/MitC), though its use isn't widespread just yet.
 
 ### Fridays
 * *\#GameFriday (@sham) - get your game face on!*
@@ -30,7 +30,7 @@ Being a very sociable social network, pnut.io's predecessor App.net generated a 
 * *\#BookClub (by ??) - read and discuss a book together.*
 
 ### Every second Monday of the month
-* [\#ThemeMonday](https://pnut.io/tags/ThemeMonday) (starts on the preceding Sunday around noon UTC) (Concept by @alicia, ably implemented by @berklee, @bazbt3 attempted) - change your avatar to a theme for a day or more.    
+* [\#ThemeMonday](https://pnut.io/tags/ThemeMonday) (live hashtag) starts on the preceding Sunday around noon UTC (Concept by @alicia, ably implemented by @berklee, maintained by @bazbt3) - change your avatar to a theme for a day or more.    
 **Link:** [A current #ThemeMonday page with history, 'rules'.](http://bazbt3.github.io/thememonday/)
 
 ---
