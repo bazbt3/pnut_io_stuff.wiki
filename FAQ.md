@@ -5,7 +5,7 @@
 * **Who are all the others I see in my timeline?** Ask, read bios, get involved.
 
 ### What?
-* **Are there rigid etiquette rules?** No, not really. If you see a conversation just jump in; simply put, don't shout at others.
+* **Are there rigid etiquette rules?** No, not really.  Not at all in fact.  If you see a conversation just jump in; simply put, don't shout at others.
 * **Is it ok if I…** Almost certainly, if you're civilised about it.
 
 ### Why?
@@ -22,8 +22,8 @@
 * **How many users are there?** From its humble beginnings and despite a lack of the usual unsustainable frenzy around new networks, 400 was passed on 2017-03-19 and should hit 500 during April.
 
 ### How?
+* **How do I search for things?** Right now search isn't setup in the API.  However, go to [the pnut-api/search 'portal'.](https://github.com/pnut-api/search)
 * **How do I find hashtags, RSS feeds for them?** *(From the pnut updates page)* Basic view of tags at `https://pnut.io/tags/{tag}` and RSS for them at `https://pnut.io/feed/rss/posts/tags/{tag}`
-* **How do I search for things?** Right now search isn't setup in the API.  However, go to [this pnut-api/search repository 'portal'.](https://github.com/pnut-api/search)
 
 ### Apps:
 * **Where are the apps?** You scrolled past the list on the way down here.
