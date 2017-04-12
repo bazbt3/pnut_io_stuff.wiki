@@ -23,6 +23,7 @@
 
 ### How?
 * **How do I find hashtags, RSS feeds for them?** *(From the pnut updates page)* Basic view of tags at `https://pnut.io/tags/{tag}` and RSS for them at `https://pnut.io/feed/rss/posts/tags/{tag}`
+* **How do I search for things?** Right now search isn't setup in the API.  However, go to [this pnut-api/search repository 'portal'.](https://github.com/pnut-api/search)
 
 ### Apps:
 * **Where are the apps?** You scrolled past the list on the way down here.
