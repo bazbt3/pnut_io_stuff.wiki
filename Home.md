@@ -1,6 +1,6 @@
 | ## What is pnut.io? | *(logo by @brainseller)* |
 | :--- | ---: |
-| [**https://pnut.io**](https://pnut.io) is a social network created by @33MHz, one which borrows heavily from the nuts-and-bolts design of the now-defunct [App.net](https://en.wikipedia.org/wiki/App.net) *(Wikipedia)* social network. | ![pnut.io logo by @brainseller](/images/pnut_logo_brainseller.png) |
+| [**https://pnut.io**](https://pnut.io) is a social network created by @33MHz, one which borrows heavily from the nuts-and-bolts design of the now-defunct [App.net](https://en.wikipedia.org/wiki/App.net) *(Wikipedia)* social network. | ![pnut.io logo by @brainseller](../../images/pnut_logo_brainseller.png) |
 
 For more, see [[the FAQ|FAQ]]** - a list of Frequently Asked Questions.
 
