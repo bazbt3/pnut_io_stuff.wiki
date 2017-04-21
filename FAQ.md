@@ -9,7 +9,7 @@
 * **Is it ok if I…** Almost certainly, if you're civilised about it.
 
 ### Why?
-* **Why can I not post an image?**  During these early days there is currently no file storage 'native' to pnut.io.  This means you must either make a link to an external file or setup an external image hosting service account to post within an app.  However Markdown image links (`![Image text](image URL)`) don't usually work correctly yet.
+* **Why can I not post an image?**  During these early days there is currently no file storage 'native' to pnut.io.  This means you must either make a link to an external file or setup an external image hosting service account to post within an app.  Markdown image links (`![Image text](image URL)`) don't usually work correctly yet.  **Technical:** pnut.io uses the [oEmbed specification.](http://oembed.com)
 
 ### When?
 * **When did pnut.io start up?** Mid-September 2016.
