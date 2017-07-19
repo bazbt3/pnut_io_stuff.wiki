@@ -17,6 +17,7 @@ The strengths of that network, however small individually, are being built on at
 * [[pnut.io Hashtags|ADN_hashtags]] - Hashtags associated with regular events, with states of mind…
   * [[#WednesdayChallenge|WednesdayChallenge]] - a weekly 1-post themed short story challenge.
   * [\#ThemeMonday](http://thememonday.bt3.com) - a monthly themed avatar change.
+  * [[#MondayNightDanceParty|MondayNightDanceParty]] - a weekly conversational and music-sharing dance party.
 * [[pnut.io Post count achievements|ADN_PCA]] - badges awarded upon reaching a predetermined number of posts.
 
 ### Social (external links):
