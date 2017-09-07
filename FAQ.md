@@ -6,7 +6,7 @@
 
 ### What?
 * **Are there rigid etiquette rules?** No, not really.  Not at all in fact.  If you see a conversation just jump in; simply put, don't shout at others.
-* **Is it ok if I…** Almost certainly, if you're civilised about it.
+* **Is it ok if I…** Almost certainly if you're civilized about it.
 
 ### Why?
 * **Why can I not post an image?**  From 2017-07-25 Pnut has a [10 GB file storage for paid users.](https://pnut.io/updates#2017-07-25.a)  Most clients now have it implemented, the rest will follow, or not.
@@ -22,8 +22,8 @@
 * **How many users are there?** From its humble beginnings and despite a lack of the usual unsustainable frenzy around new networks, 400 was passed on 2017-03-19 and should hit 500 during April.
 
 ### How?
-* **How do I search for things?** Right now search isn't setup in the API.  However, go to [the pnut-api/search 'portal'.](https://github.com/pnut-api/search)
-* **How do I find hashtags, RSS feeds for them?** *(From the pnut updates page)* Basic view of tags at `https://pnut.io/tags/{tag}` and RSS for them at `https://pnut.io/feed/rss/posts/tags/{tag}`
+* **How do I search for things?** It's now setup in the API. You can do a search with every client supporting it. 
+* **How do I find hashtags, RSS feeds for them?** *(From the Pnut updates page)* Basic view of tags at `https://pnut.io/tags/{tag}` and RSS for them at `https://pnut.io/feed/rss/posts/tags/{tag}`
 
 ### Apps:
 * **Where are the apps?** You scrolled past the list on the way down here.
